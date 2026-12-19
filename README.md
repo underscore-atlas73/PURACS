@@ -14,7 +14,6 @@ The roadmap organizes generic functionalities into "A" (Architecture) stages. Th
 - [x] A name
 ### Basic Support (i386; A0 Stage) [1992]
 - [x] Cross-Compiler Setup
-- [x] x86_32 to x86_64 Bootstrapper
 - [x] Legacy VGA text-mode Display Driver
 - [x] Legacy 8259 PIC Driver
 - [X] Legacy PIT Sysclock
@@ -35,6 +34,8 @@ The roadmap organizes generic functionalities into "A" (Architecture) stages. Th
 - [ ] Generic PCI Parsing
 ### A2 Stage (i686) [1996/'97]
 - [ ] Generic ACPI Parsing
+### A3 Stage (x86_64) [2003]
+- [x] x86_32 to x86_64 Bootstrapper (TODO: Migrate to appropriate branch, when branch exists...)
 
 - [Scratch File (More Frequently Updated)](.org/main.org) (some formatting may be broken due to Github stripping Emacs Org files)
    
