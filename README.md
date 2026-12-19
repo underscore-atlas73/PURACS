@@ -1,6 +1,6 @@
 # PURACS
 	The Personal Use Resource Adaptive Computer System.
-A hobby operating system turned passion-project. PURACS is an operating system directed towards adaptability and "leaving no one behind" (backwards-compatability with resource and device usage). It is (currently) developed by one person.
+A hobby operating system turned passion-project. PURACS is an operating system directed towards adaptability and "leaving no one behind" (backwards compatability with resource and device usage). It is (currently) developed by one person.
   
 This project aims to remain human. AI-assistance and usage as a tool is not frowned upon in contributions, but please refrain from acting as a ["meat-proxy"](https://meatproxy.me/).
   
@@ -37,7 +37,7 @@ The roadmap organizes generic functionalities into "A" (Architecture) stages. Th
 ### A3 Stage (x86_64) [2003]
 - [x] x86_32 to x86_64 Bootstrapper (TODO: Migrate to appropriate branch, when branch exists...)
 
-- [Scratch File (More Frequently Updated)](.org/main.org) (some formatting may be broken due to Github stripping Emacs Org files)
+- [Scratch File (More Frequently Updated)](.org/main.org) (some formatting may be broken due to GitHub stripping Emacs Org files)
    
 # General Planned Features
 - Syscalls (custom calling convention)
